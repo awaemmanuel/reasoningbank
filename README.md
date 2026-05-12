@@ -265,6 +265,15 @@ Tests mock the Anthropic client so they run without an API key. The first test i
 
 ---
 
+## Contributing
+
+Issues and pull requests welcome. Please:
+
+1. Open an issue first for non-trivial changes so we can align on scope.
+2. Keep PRs focused — one logical change per PR.
+3. Run `python -m pytest -q` locally before pushing; CI will run it too.
+4. Match the existing style (type hints, no docstrings unless non-obvious, no comment fluff).
+
 ## License
 
 [MIT](LICENSE) © 2026 ReasoningBank Contributors
